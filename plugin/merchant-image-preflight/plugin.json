@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "merchant-image-preflight",
+  "version": "1.0.0",
+  "description": "Review merchant product image metadata.",
+  "author": {
+    "name": "gptenv"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gptenv/merchant-image-preflight",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Merchant Image Preflight",
+        "shortDescription": "Review product images",
+        "longDescription": "Check product image dimensions, file sizes and review signals.",
+        "developerName": "gptenv",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": "Review this product image catalog before upload.",
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg"
+      }
+    }
+  }
+}
